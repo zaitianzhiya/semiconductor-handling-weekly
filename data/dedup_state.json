@@ -52,12 +52,12 @@
     },
     "evt:d4842f64c687": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W47",
+      "last_seen_week": "2026-W48",
       "title": "Artificial Intelligence"
     },
     "evt:b528e5d0df13": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W47",
+      "last_seen_week": "2026-W48",
       "title": "SRT Marine Systems PLC"
     },
     "evt:527e0c70493a": {
@@ -72,12 +72,12 @@
     },
     "evt:fca0e1eda050": {
       "first_seen_week": "2026-W42",
-      "last_seen_week": "2026-W43",
+      "last_seen_week": "2026-W48",
       "title": "VanEck Semiconductor ETF"
     },
     "evt:6d63b3833a89": {
       "first_seen_week": "2026-W42",
-      "last_seen_week": "2026-W46",
+      "last_seen_week": "2026-W48",
       "title": "Best Semiconductor Stocks"
     },
     "evt:394d13f1790c": {
@@ -232,7 +232,7 @@
     },
     "evt:88dc64bfda85": {
       "first_seen_week": "2026-W45",
-      "last_seen_week": "2026-W46",
+      "last_seen_week": "2026-W48",
       "title": "NXP Semiconductors N.V."
     },
     "evt:c818fa5d4d40": {
@@ -339,6 +339,36 @@
       "first_seen_week": "2026-W47",
       "last_seen_week": "2026-W47",
       "title": "Latest Senate Polls: Midterm Elections 2026"
+    },
+    "evt:74a7ef7a3be5": {
+      "first_seen_week": "2026-W48",
+      "last_seen_week": "2026-W48",
+      "title": "VanEck Semiconductor ETF (SMH)"
+    },
+    "evt:5199f1000964": {
+      "first_seen_week": "2026-W48",
+      "last_seen_week": "2026-W48",
+      "title": "Semiconductor lasers articles from across Nature Portfolio"
+    },
+    "evt:4fbf39ed0c62": {
+      "first_seen_week": "2026-W48",
+      "last_seen_week": "2026-W48",
+      "title": "Economic Security and Technology"
+    },
+    "evt:12fb9f550868": {
+      "first_seen_week": "2026-W48",
+      "last_seen_week": "2026-W48",
+      "title": "NVIDIA expands supply chain commitments for AI infrastructure"
+    },
+    "evt:4cb88f8cff76": {
+      "first_seen_week": "2026-W48",
+      "last_seen_week": "2026-W48",
+      "title": "The Sovereign AI Paradox: Who Controls the Compute?"
+    },
+    "evt:b926ff126a42": {
+      "first_seen_week": "2026-W48",
+      "last_seen_week": "2026-W48",
+      "title": "Rakuten is cards, Honda is motorcycles. We investigated the 'unexpected profit drivers' of 25 Japanese companies using securities reports."
     }
   }
 }
