@@ -17,7 +17,7 @@
     },
     "evt:ec0d5bf3cc7d": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W46",
+      "last_seen_week": "2026-W49",
       "title": "Murata Manufacturing Co. Ltd."
     },
     "evt:8f9a3dd98dde": {
@@ -52,12 +52,12 @@
     },
     "evt:d4842f64c687": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W48",
+      "last_seen_week": "2026-W49",
       "title": "Artificial Intelligence"
     },
     "evt:b528e5d0df13": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W48",
+      "last_seen_week": "2026-W49",
       "title": "SRT Marine Systems PLC"
     },
     "evt:527e0c70493a": {
@@ -82,12 +82,12 @@
     },
     "evt:394d13f1790c": {
       "first_seen_week": "2026-W42",
-      "last_seen_week": "2026-W46",
+      "last_seen_week": "2026-W49",
       "title": "Taiwan Semiconductor Manufacturing Co. Ltd. ADR"
     },
     "evt:e63dedba4784": {
       "first_seen_week": "2026-W42",
-      "last_seen_week": "2026-W44",
+      "last_seen_week": "2026-W49",
       "title": "List of Semiconductor Stocks in India"
     },
     "evt:b648d2f51c81": {
@@ -369,6 +369,31 @@
       "first_seen_week": "2026-W48",
       "last_seen_week": "2026-W48",
       "title": "Rakuten is cards, Honda is motorcycles. We investigated the 'unexpected profit drivers' of 25 Japanese companies using securities reports."
+    },
+    "evt:b1451d4455fd": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "VanEck Semiconductor UCITS ETF"
+    },
+    "evt:71a8d8404908": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "オー・エイチ・ティーの取引履歴を振り返りませんか？"
+    },
+    "evt:db9aa3a623ac": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "What Taiwan Can Teach America About Building a Chip Industry"
+    },
+    "evt:08cf024220c1": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "UL-217 Smoke Detector Module with Nuisance Detection"
+    },
+    "evt:1b598668eb78": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "TSMC readies 1.4-nanometer process for customer designs, targets 2028 output"
     }
   }
 }
