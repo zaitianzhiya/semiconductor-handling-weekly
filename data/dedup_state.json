@@ -377,7 +377,7 @@
     },
     "evt:71a8d8404908": {
       "first_seen_week": "2026-W49",
-      "last_seen_week": "2026-W49",
+      "last_seen_week": "2026-W50",
       "title": "オー・エイチ・ティーの取引履歴を振り返りませんか？"
     },
     "evt:db9aa3a623ac": {
@@ -394,6 +394,16 @@
       "first_seen_week": "2026-W49",
       "last_seen_week": "2026-W49",
       "title": "TSMC readies 1.4-nanometer process for customer designs, targets 2028 output"
+    },
+    "evt:b510e2a8dfd5": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Sinfonia Technology Co. Ltd."
+    },
+    "evt:22e41ed86afa": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity"
     }
   }
 }
