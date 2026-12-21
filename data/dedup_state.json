@@ -17,7 +17,7 @@
     },
     "evt:ec0d5bf3cc7d": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W51",
+      "last_seen_week": "2026-W52",
       "title": "Murata Manufacturing Co. Ltd."
     },
     "evt:8f9a3dd98dde": {
@@ -52,12 +52,12 @@
     },
     "evt:d4842f64c687": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W49",
+      "last_seen_week": "2026-W52",
       "title": "Artificial Intelligence"
     },
     "evt:b528e5d0df13": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W49",
+      "last_seen_week": "2026-W52",
       "title": "SRT Marine Systems PLC"
     },
     "evt:527e0c70493a": {
@@ -147,7 +147,7 @@
     },
     "evt:f6c0b8195cf3": {
       "first_seen_week": "2026-W44",
-      "last_seen_week": "2026-W44",
+      "last_seen_week": "2026-W52",
       "title": "Rorze (6323) Stock Forecast & Price Target"
     },
     "evt:91829d182929": {
@@ -372,7 +372,7 @@
     },
     "evt:b1451d4455fd": {
       "first_seen_week": "2026-W49",
-      "last_seen_week": "2026-W51",
+      "last_seen_week": "2026-W52",
       "title": "VanEck Semiconductor UCITS ETF"
     },
     "evt:71a8d8404908": {
@@ -449,6 +449,51 @@
       "first_seen_week": "2026-W51",
       "last_seen_week": "2026-W51",
       "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design"
+    },
+    "evt:50a793bfa601": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "BROOKS AUTOMATION INC BROOKS AU (0HQ1.L) Q3 FY2025 earnings call transcript"
+    },
+    "evt:54cba8151dbc": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "These Brooks Shoes Are Approved by Podiatrists, Disney-goers, and Nurses—and They're on Rare Sale"
+    },
+    "evt:0a782d07698f": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "36氪首发 ｜ 半导体晶圆厂自动物料传送系统AMHS提供商「弥费科技」获数亿元B轮融资，产品已交付全球多家头部晶圆代工厂"
+    },
+    "evt:1e8c203455cb": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "谷歌联合晶圆厂开源PDK，芯片设计新革命来了"
+    },
+    "evt:5e34fe95b296": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "中芯国际、华虹财报接力，深挖晶圆代工三大趋势"
+    },
+    "evt:cafa21bf4f01": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "静电卡盘国产化，半导体零部件的艰难突围"
+    },
+    "evt:2b2534a28a14": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "36氪首发｜填补国内前道暗场缺陷检测市场空白，「纳诺半导体」完成数千万A1轮融资"
+    },
+    "evt:fe4720414de5": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures"
+    },
+    "evt:0d2114f81f25": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Europe and Russia 2030 — Military Readiness – Strategic Vulnerabilities and the Risk of Full-Scale Conflict"
     }
   }
 }
